@@ -1,2 +1,0 @@
-cdn.discordapp.com: BLOCKED (000)
-media.discordapp.net: BLOCKED (000)
